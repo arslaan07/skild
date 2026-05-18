@@ -1,0 +1,67 @@
+export const DUMMY_SKILLS: SkillRecord[] = [
+	{
+		id: "skill-001",
+		title: "Git Commit Assistant",
+		slug: "git-commit-assistant",
+		description:
+			"Generates conventional commit messages from staged diffs and repository context.",
+		category: "Developer Tools",
+		tags: ["git", "commits", "conventional-commits"],
+		installCommand: "npx skild add git-commit-assistant",
+		createdAt: "2026-05-10T14:22:00.000Z",
+		authorClerkId: "user_2abc123",
+		authorEmail: "dev@example.com",
+	},
+	{
+		id: "skill-002",
+		title: "API Schema Validator",
+		slug: "api-schema-validator",
+		description:
+			"Validates OpenAPI and JSON Schema definitions against live API responses.",
+		category: "Testing",
+		tags: ["openapi", "validation", "api"],
+		installCommand: "npx skild add api-schema-validator",
+		createdAt: "2026-05-12T09:15:00.000Z",
+		authorClerkId: "user_2def456",
+		authorEmail: "qa@example.com",
+	},
+	{
+		id: "skill-003",
+		title: "Accessibility Auditor",
+		slug: "accessibility-auditor",
+		description:
+			"Runs WCAG-focused checks on React components and suggests semantic HTML fixes.",
+		category: "Quality",
+		tags: ["a11y", "wcag", "react"],
+		installCommand: "npx skild add accessibility-auditor",
+		createdAt: "2026-05-13T18:40:00.000Z",
+		authorClerkId: null,
+		authorEmail: null,
+	},
+	{
+		id: "skill-004",
+		title: "Firestore Query Builder",
+		slug: "firestore-query-builder",
+		description:
+			"Builds typed Firestore queries with pagination, filters, and index hints.",
+		category: "Backend",
+		tags: ["firestore", "firebase", "database"],
+		installCommand: "npx skild add firestore-query-builder",
+		createdAt: "2026-05-14T11:05:00.000Z",
+		authorClerkId: "user_2ghi789",
+		authorEmail: "backend@example.com",
+	},
+	{
+		id: "skill-005",
+		title: "PR Description Writer",
+		slug: "pr-description-writer",
+		description:
+			"Drafts pull request summaries from branch diffs, linked issues, and commit history.",
+		category: "Collaboration",
+		tags: ["github", "pull-requests", "documentation"],
+		installCommand: "npx skild add pr-description-writer",
+		createdAt: "2026-05-15T16:30:00.000Z",
+		authorClerkId: "user_2jkl012",
+		authorEmail: "team@example.com",
+	},
+];

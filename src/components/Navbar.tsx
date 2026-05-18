@@ -8,7 +8,7 @@ export function Navbar() {
 					<div className="glyph" />
 				</div>
 				<Link to="/">
-													<span>Skild</span>
+					<span>Skild</span>
 				</Link>
 			</div>
 
